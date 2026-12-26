@@ -72,5 +72,62 @@ public class First {
 // 	sc.nextLine();
 //	b=sc.nextLine();//name
 // 	System.out.println(a+" "+" hello  I  am "+b);
+// Task 7:Write a Swapping program in 3 different methods. i) Using temporary variable. ii) iii) Using Arithmetic without temporary variable. Using Logical XOR. 
+	//Using temporary operator
+//	int a,b;
+//    a=sc.nextInt();
+//    b=sc.nextInt();
+//	  System.out.println("Before swapping:");
+//    System.out.println("a="+a);
+//    System.out.println("b="+b);
+//    System.out.println("After swapping:");
+//    int c;
+//    c=a;
+//    a=b;
+//    b=c;
+//    System.out.println("a="+a);
+//    System.out.println("b="+b);
+//without using temporary operator
+//	System.out.println("Before swapping:");
+//	System.out.println("a="+a);
+//	System.out.println("b="+b);
+//	System.out.println("After swapping:");
+//	a=a+b;
+//	b=a-b;
+//	a=a-b;
+//	System.out.println("a="+a);
+//	System.out.println("b="+b);
+//	System.out.println();
+	//Logical operator
+//    System.out.println("Before swapping:");
+//    System.out.println("a="+a);
+//    System.out.println("b="+b);
+//    System.out.println("After swapping:");
+//    a=a^b;
+//    b=a^b;
+//    a=a^b;
+//    System.out.println("a="+a);
+//    System.out.println("b="+b);
+
+	//Task 11:Find the Perimeter of Square, Circle, Rectangle and Triangle. 
+//	int a,l,b,c,r;
+//	a=sc.nextInt();
+//	l=sc.nextInt();
+//	b=sc.nextInt();
+//	c=sc.nextInt();
+//	r=sc.nextInt();
+//	System.out.println("Perimeter of square:"+(4*a));
+//	System.out.println("Perimeter of Circle:"+(2*3.14*r));
+//	System.out.println("Perimeter of Rectangle :"+(2*(l+b)));
+//	System.out.println("Perimeter of triangle :"+(a+a+a));
+  //	task 13:Find the Minimum and Maximum Value of 2 numbers using Control Operator. 
+//	int a=20,b=36;
+//    if(a>b) {
+//    	System.out.println("Maximum");
+//    }
+//    	else {
+//    		System.out.println("Minimum");
+//    		
+//    	}
 }
 }
