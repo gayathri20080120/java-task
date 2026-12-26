@@ -47,7 +47,22 @@ public class First {
 //	int val=c;
 //	System.out.println("new value:"+val);
 	
-	//Task 8:Find the Area of Square, Circle, Rectangle and Triangle. 
+	//Task 8:Find the Area of Square, Circle, Rectangle and Triangle.
+	int a,l,h,b,r;
+	a=sc.nextInt();
+	b=sc.nextInt();
+	l=sc.nextInt();
+	h=sc.nextInt();
+	r=sc.nextInt();
+	//square
+	System.out.println("Area of square:"+(a*a));
+	//circle
+	System.out.println("Area of circle:"+(3.14*r*r));
+	//triangle
+	System.out.println("Area of triangle:"+(1/2*b*h));
+	//rectangle
+	System.out.println("Area of rectangle:"+(l*b));
+	
 	
 	
    //Task 10:Get a user value as integer then a word and then a Statement. Expected Output:   1  Hello  I am <Name>	
