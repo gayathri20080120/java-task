@@ -1,0 +1,61 @@
+package programes;
+
+import java.util.Scanner;
+
+public class First {
+	public static void main(String[] args)
+	{
+	Scanner sc= new Scanner(System.in);
+//	 Task 1:Print "Hi I am < Your name>" Print "Welcome to" on next line. Print "Java" continues with space.
+//	System.out.println("Hi I am Gayathri");
+//    System.out.println("Welcome to");
+//    System.out.println("Java");
+
+//	Task 3:Get input values using Scanner and perform Arithmetic and Assignment           Operations. 
+//    int a,b;
+//    a=sc.nextInt();
+//    b=sc.nextInt();
+//    System.out.println(a+b);
+//    System.out.println(a-b);
+//    System.out.println(a*b);
+//    System.out.println(a/b);
+//    System.out.println(a%b);
+//    System.out.println(a+=20);
+//    System.out.println(b-=10);
+//    System.out.println(a*4);
+//    System.out.println(b%2);
+
+	//  Task 4:Get 2 numbers from user and Multiply those numbers. Then print those as table format.  Example: Enter the  value : 25 Enter the b Value : 5 Multiplication : 25 * 5 = 125
+//	int x,y;
+//	System.out.println("enter the value:");
+//    System.out.println("enter the value:");	
+//	x=sc.nextInt();//1
+//	y=sc.nextInt();//2
+////	1 x 2 = 2
+//	System.out.println("Multiplication:"+x+" x "+y+" = "+(x*y));
+
+	//	 Task 5:Perform the Operations :  a= -5+8*6 b=(55+9)%9 c=20+(-3)*5/8 d=5+15/3*2-8%3 
+ 
+// System.out.println("a="+(-5+8*6));
+// System.out.println("b="+((55+9)%9));
+// System.out.println("c="+(20+(-3)*5/8));
+// System.out.println("d="+(5+15/3*2-8%3));
+
+	//	 Task 6:Get a Char as input from user and Find ASCII value for that Char
+//	char c;
+//	c=sc.next().charAt(0);
+//	int val=c;
+//	System.out.println("new value:"+val);
+	
+	//Task 8:Find the Area of Square, Circle, Rectangle and Triangle. 
+	
+	
+   //Task 10:Get a user value as integer then a word and then a Statement. Expected Output:   1  Hello  I am <Name>	
+//	int a;
+//	String b;
+// 	a=sc.nextInt();//number
+// 	sc.nextLine();
+//	b=sc.nextLine();//name
+// 	System.out.println(a+" "+" hello  I  am "+b);
+}
+}
