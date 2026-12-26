@@ -129,5 +129,19 @@ public class First {
 //    		System.out.println("Minimum");
 //    		
 //    	}
+//task 14:Convert a byte value to int and double. 
+//	byte b=30;
+//	int i=(int)b;
+//	System.out.println("converting byte into int:"+i);
+//	//double
+//	double d=(double)b;
+//	System.out.println("converting byte into double:"+d);
+
+	//  Task 15:Covert a double value to short and float.
+	
+//	double d=205647.84000;
+//	short s=(short)d;
+//	System.out.println("Converting double value into short value:"+s);
+//	
 }
 }
