@@ -1,0 +1,20 @@
+package programes;
+
+import java.util.Random;
+
+public class UserInputRandomNumber {
+	public static void main(String[] args) {
+		Random rd=new Random();
+		//otp
+		int n1,n2,n3,n4;
+		n1=rd.nextInt(0,9);
+		n2=rd.nextInt(0,9);
+		n3=rd.nextInt(0,9);
+		n4=rd.nextInt(0,9);
+		System.out.println("OTP :"+n1+n2+n3+n4);
+		
+		
+	
+	}
+
+}
