@@ -1,0 +1,33 @@
+package programes;
+
+import java.util.Scanner;
+
+
+public class UserinputMathFunction {
+	
+	public static void main (String[] args) {
+//		System.out.println(Math.PI);
+		//hypotenus
+		Scanner sc=new Scanner(System.in);
+//		System.out.print("Enter a value:");
+//		int a=sc.nextInt();
+//		System.out.print("Enter b value:");
+//		int b=sc.nextInt();
+//		System.out.println(Math.sqrt(a^2+b^2));
+		//circumference
+		System.out.println(Math.PI);
+		System.out.println("Enter the value for radius:");
+		double radi=sc.nextDouble();
+//		System.out.print(2*Math.PI*radi);
+		//area
+		//System.out.println(Math.PI*Math.pow(radi,2));
+		//volume
+		System.out.println((4.0/3.0)*Math.PI*Math.pow(radi,3));
+		
+		
+		
+		
+		
+	}
+
+}
